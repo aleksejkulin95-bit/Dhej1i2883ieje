@@ -1,0 +1,2 @@
+GSAP and ScrollTrigger are distributed under the GSAP Standard License.
+https://gsap.com/standard-license/
