@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aleksejkulin95-bit.github.io/Dhej1i2883ieje/db-roofing-motion/sitemap.xml
